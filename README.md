@@ -24,9 +24,9 @@ Active development for 18+ months. Primary daily-driver tool for my own competit
 
 ## Currently
 
-- Career pivot into AI/tech — Security+ in progress, networking degree wrapping up
+- Career pivot into AI/tech. Some networking coursework done; Security+ on the list
 - Extending `claude-harness` as a general pattern for agent-based workflow automation
-- Captaining [Team Resolve](https://github.com/Zuxas/TeamResolve) — 5x Regional Championship qualifier
+- Captain of [Team Resolve](https://github.com/Zuxas/TeamResolve). Personally qualified for 5 Magic: The Gathering Regional Championships
 
 ## Interests
 
