@@ -12,21 +12,25 @@ I build data- and AI-native tooling in Python — end to end, mostly solo: scrap
 - PyQt6 desktop app: meta trends, NxN matchup matrices, field-weighted deck EV
 - Hybrid archetype classifier — alias/fuzzy rules **+ a scikit-learn KNN over 768-dim ModernBERT card embeddings** (up to 91% held-out accuracy, 147 archetypes)
 - An **MCP server** exposing the database as read-only, agent-callable tools with explicit data-provenance labelling (Claude Code integration)
-- ~347 automated tests
+- 1,600+ automated tests, run on every push
 
-**[mtg-sim](https://github.com/Zuxas/mtg-sim)** — A full **rules-engine Monte Carlo simulator** for Magic (~121k LOC, Python).
+**[mtg-sim](https://github.com/Zuxas/mtg-sim)** — A full **rules-engine Monte Carlo simulator** for Magic (~140k LOC, Python).
 - Real engine — mana validation, combat resolution, the stack, keyword parsing — *not heuristics*
 - 1,000–30,000 iterations per matchup; parallelized across CPU cores (`ProcessPoolExecutor`)
-- A scikit-learn win-probability model + 90+ archetype decision-logic modules
+- A scikit-learn win-probability model + 70+ hand-written archetype decision-logic modules covering 140+ registered decks
 
 **[claude-harness](https://github.com/Zuxas/claude-harness)** — A reusable scaffold that extends Claude Code with persistent knowledge blocks and session-state checkpointing.
 - A documented planner / executor / evaluator agent pattern
 - Local-default (Gemma via Ollama) / Claude-opt-in model setup
 - The applied instance runs an unattended nightly pipeline (generate → simulate → validate) across my other repos
 
-**[Team Resolve](https://zuxas.github.io/TeamResolve/)** — A **live**, data-driven strategy site (GitHub Pages).
-- 93 deployed playbooks; vanilla HTML/CSS/JS, no framework
-- A Python exporter feeds **live win-rates from the analyzer database** into the playbook tables — a pipeline spanning three of my repos
+**[Team Resolve](https://zuxas.github.io/TeamResolve/)** — A data-driven strategy site (GitHub Pages).
+- 45 deployed playbooks; vanilla HTML/CSS/JS, no framework
+- A Python exporter feeds win rates from the analyzer database into the site's meta table — a pipeline spanning three of my repos
+
+**[bob](https://github.com/Zuxas/bob)** and **[council](https://github.com/Zuxas/council)** — Two Claude Code skills that work as a pair.
+- Bob drives a task to proven-done (independent verification, adversarial review) or stops with a handoff saying why
+- The Council is a blind multi-seat review board he consults before high-risk changes; verdicts are weighed by evidence, not votes
 
 ---
 
